@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student portfolio for networking and distributed computing projects.">
+  <title>Student Portfolio | Networking & Distributed Computing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Student Portfolio<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#network">Network study</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Networking · Distributed computing · Applied data</p>
+        <h1 id="hero-title">Learning by building systems that communicate.</h1>
+        <p class="intro">This portfolio documents practical work in socket programming, distributed word counting, and machine learning with Spark.</p>
+        <a class="primary-link" href="#projects">Explore the projects <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="node node-a">Client</div>
+        <div class="link link-a"></div>
+        <div class="node node-b">Server</div>
+        <div class="link link-b"></div>
+        <div class="node node-c">Data</div>
+      </div>
+    </section>
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <p class="section-label">01 / About</p>
+      <div>
+        <h2 id="about-title">A practical computing portfolio</h2>
+        <p>The work here focuses on making communication and computation observable. Each project pairs an implementation with testing and an explanation of the resulting behaviour.</p>
+      </div>
+    </section>
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <p class="section-label">02 / Projects</p>
+      <div>
+        <h2 id="projects-title">Coursework projects</h2>
+        <div class="cards">
+          <article class="card"><span class="card-number">01</span><h3>Video over TCP and UDP</h3><p>Frame based streaming with packet capture and transport comparison.</p><span class="tag">Python sockets</span></article>
+          <article class="card"><span class="card-number">02</span><h3>Distributed word count</h3><p>The same text processed with standard Python, Hadoop MapReduce, and Spark.</p><span class="tag">Hadoop · Spark</span></article>
+          <article class="card"><span class="card-number">03</span><h3>Machine learning workflow</h3><p>Data preparation, model training, and held out evaluation using Spark MLlib.</p><span class="tag">Spark MLlib</span></article>
+        </div>
+      </div>
+    </section>
+    <section id="network" class="section network" aria-labelledby="network-title">
+      <p class="section-label">03 / Network study</p>
+      <div>
+        <h2 id="network-title">How this page reaches a browser</h2>
+        <p>The accompanying coursework report records the site's DNS resolution, ping latency, traceroute path, and packet capture observed from the test computer. These measurements describe one network and one point in time.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>Student Portfolio</span><span>CSI205TC Networking and Distributed Computing</span></footer>
+</body>
+</html>
